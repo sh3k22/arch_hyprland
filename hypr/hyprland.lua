@@ -13,7 +13,7 @@ hl.monitor({
 ---- MY PROGRAMS ----
 ---------------------
 local terminal    = "kitty"
-local fileManager = "ranger"
+local fileManager = "dolphin"
 local menu        = "rofi -show drun"
 local	hyprlock		= "hyprlock"
 local hyprshot		=	"hyprshot -m region"
@@ -25,6 +25,7 @@ local hyprshot		=	"hyprshot -m region"
 hl.on("hyprland.start", function () 
 	hl.exec_cmd("waybar")
 	hl.exec_cmd("awww-daemon & swaync & hypridle")
+  hl.exec_cmd("hyprctl setcursor hyprcursor_Dracula 24")
 	hl.exec_cmd(terminal)
 end)
 
@@ -32,8 +33,10 @@ end)
 -------------------------------
 ---- ENVIRONMENT VARIABLES ----
 -------------------------------
-hl.env("XCURSOR_SIZE", "24")
+hl.env("HYPRCURSOR_THEME", "hyprcursor_Dracula")
 hl.env("HYPRCURSOR_SIZE", "24")
+hl.env("XCURSOR_THEME", "hyprcursor_Dracula")
+hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRSHOT_DIR", "/home/lukasz/.config/hypr/hyprshot")
 
 
