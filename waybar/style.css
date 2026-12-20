@@ -1,68 +1,97 @@
 * {
-	/* Global waybar settings */
-		font-family: "JetBrainsMono Nerd Font";
-		font-size: 16px;
-		font-weight: bold;
-		min-width: 0;
-    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 15px;
+    font-weight: bold;
+    min-height: 0;
+    border: none;
 }
 
 window#waybar {
     background: transparent;
     color: #cdd6f4;
-		border-radius: 15px;
 }
 
-tooltip {
-		background: #1e1e2e;
-		border: 1px solid #45475a;
-		border-radius: 15px;
+.modules-left,
+.modules-center,
+.modules-right {
+    background: #1e1e2e;
+    border: 1px solid #313244;
+    border-radius: 12px;
+    padding: 4px 8px;
 }
 
-tooltip label {
-		color: #cdd6f4;
-		padding: 6px;
+#network,
+#cpu,
+#memory,
+#pulseaudio,
+#battery {
+    margin-left: 8px;
+    margin-right: 8px;
+    padding: 0 8px;
 }
 
-/* Workspaces */ 
 #workspaces button {
-		color: #6c7086;
-		padding: 0 8px;
-		border-radius: 10px;
+    color: #6c7086;
+    padding: 0 8px;
+    margin: 2px;
+    border-radius: 8px;
 }
 
 #workspaces button.active {
-	  color: #cba6f7;
-    background: transparent;
+    color: #1e1e2e;
+    background: #cba6f7;
 }
 
-/* Center module styling */
-.modules-center {
-	  background: #1e1e2e;
+#workspaces button:hover {
+    background: #45475a;
+    color: #cdd6f4;
+}
+
+#window {
+    color: #a6adc8;
+    padding: 0 10px;
+}
+
+#clock {
+    color: #cba6f7;
     padding: 0 12px;
-    margin: 4px 2px;
-    border-radius: 10px;
 }
 
-/* Group modules styling */
-#clock,
-#workspaces,
-#network,
-#pulseaudio,
+#cpu {
+    color: #89b4fa;
+    padding: 0 8px;
+}
+
+#memory {
+    color: #a6e3a1;
+    padding: 0 8px;
+}
+
+#network {
+    color: #94e2d5;
+    padding: 0 8px;
+}
+
+#pulseaudio {
+    color: #cba6f7;
+    padding: 0 8px;
+}
+
 #battery {
-	  background: #1e1e2e;
-    padding: 0 12px;
-    margin: 4px 2px;
-    border-radius: 10px;
+    color: #a6e3a1;
+    padding: 0 8px;
 }
 
-/* Netwok */
-#network,
-#network.disconnected {
-	margin-left: 10px;
+#battery.warning {
+    color: #ff0000;
+		background: transparent;
 }
 
-/* Battery */
+#battery.critical {
+    color: #f38ba8;
+		background: transparent;
+}
+
 #battery.charging,
 #battery.plugged,
 #battery.critical.charging,
@@ -74,4 +103,15 @@ tooltip label {
 #battery.critical:not(.charging) {
     background-color: transparent;
 		color: #ff0000;
+}
+
+tooltip {
+    background: #181825;
+    border: 1px solid #45475a;
+    border-radius: 8px;
+}
+
+tooltip label {
+    color: #cdd6f4;
+    padding: 5px;
 }
