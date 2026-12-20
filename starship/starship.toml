@@ -7,5 +7,5 @@ style = 'bold #bd93f9'
 
 [character]
 disabled = false
-success_symbol = "[](bold #a6e3a1)"
-error_symbol = "[](bold #f18aa7)"
+success_symbol = "[❯](bold #a6e3a1)"
+error_symbol = "[✖](bold #f18aa7)"
